@@ -55,10 +55,9 @@
 | Use case name     | Add Image
 | ------------- |:-------------:
 | Actors      | Logged in User, Administrator
-| Description      | A user of the System uploads media- Audio. 
+| Description      | A user of the System uploads media- Image. 
 | Basic flow      |  The System prompts user for Title, Description, Category, language, and group. The user enters in the information and when he click on "KEEP THIS" button image is stored for upload.
-![Add media- Audio] ( https://ibin.co/2gmGEmbRiRHp.png)
-
+![Add media- Image] ( https://imagebin.ca/2gmOp7Al2LgR/img_1.png)
 
 
 
