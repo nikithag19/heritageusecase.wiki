@@ -11,4 +11,8 @@
 |Failure | Unable to get the map if internet is absent or if the current map area is not loaded. We might have to support off line loading of maps.
 
 
-![Map View] (https://ibin.co/2gmwzVwBk3OL.png)
+
+
+Category Search 
+
+![Map Category Search ] (https://ibin.co/2gmxcXcxWPyL.png)
