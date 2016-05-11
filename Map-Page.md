@@ -20,3 +20,10 @@ Category Search
 
 ### Category Search 
 ![Map Category Search ] (https://ibin.co/2gmxcXcxWPyL.png)
+
+
+### Map Region Configuration 
+
+On selecting the different regions map is relocated and repainted to reflect the new lat and long positions.
+![Map Category Search ] (https://ibin.co/2gn17X6RZxmI.png)
+
