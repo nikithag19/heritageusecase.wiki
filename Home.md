@@ -33,6 +33,7 @@
 |Post condition |
 |Success |The user entered successful information and is returned to the home page as a Logged In User showing the message Registration saved!Please check your email for confirmation.
 |Failure |User is unable to log in for one or more reasons and is returned to the home page as a Guest.
+![Register] (https://ibin.co/2gmDBZwkYOLe.png)
 
 
 
