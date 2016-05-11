@@ -33,7 +33,7 @@
 |Success |The user entered successful information and is returned to the home page as a Logged In User showing the message Registration saved!Please check your email for confirmation.
 |Failure |User is unable to log in for one or more reasons and is returned to the home page as a Guest.
 
-![Register] (http://dvsac.org/wp-content/uploads/2015/04/register-here-button.png)
+![Register] (https://ibin.co/2gmDBZwkYOLe.png)
 ### Use case 3: Add media- Image
 | Use case name     | Add image
 | ------------- |:-------------:
@@ -42,7 +42,6 @@
 | Basic flow      |  The System prompts user for Title, Description, Category, language, and group. The user enters in the information and when he click on "KEEP THIS" button image is stored for upload.
 
  
-
 
 
 
