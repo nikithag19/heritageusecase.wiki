@@ -1,1 +1,1 @@
-SSSSSSSSSSSSSS
+User will be able to select a different kind of Map for logging and viewing.
