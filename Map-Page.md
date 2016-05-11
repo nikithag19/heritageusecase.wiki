@@ -1,1 +1,13 @@
-ssssssssssssss
+### Use case 1: Map View
+| Use case name     | Map View        
+| ------------- |:-------------:
+| Actors      | User, Administrator 
+| Description      | Email shall be used in login operations along with the strong password
+| Basic flow      | when a system user is not logged in, goes to the login page. The system prompts the                      user for a username and password or register new account The user enters his/her username and password.The system validates the entered username and password, making sure that the entered username is a valid username in the System, and that the required password is entered for the entered username.The user is signed in and returned to the home page as a Logged In User.
+|Alternate Flows      | If the User entered an invalid username and/or password, the following occurs: The system describes the reasons why the User failed authentication.The system presents the User with suggestions for changes necessary to allow the User to pass authentication.The system prompts the User to re-enter the valid information.The Basic Flow continues where the User enters new information (see step 2 of the Basic Flow).
+|Post condition |
+|Success | The User is authenticated and the system displays a home page based on the user type.
+|Failure | User is unable to log in for one or more reasons.
+
+
+![Login] (https://ibin.co/2gmFcgzAq2hS.png)
