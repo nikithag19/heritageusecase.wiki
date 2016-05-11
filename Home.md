@@ -10,6 +10,7 @@
 |Failure | User is unable to log in for one or more reasons.
 
 
+![Login] (https://ibin.co/2gmFcgzAq2hS.png)
 
 
 ### Use case 2: Forgot password
@@ -40,8 +41,8 @@
 | Actors      | Logged in User, Administrator
 | Description      | A user of the System uploads media- Image. 
 | Basic flow      |  The System prompts user for Title, Description, Category, language, and group. The user enters in the information and when he click on "KEEP THIS" button image is stored for upload.
+![Add media- Image] ( https://ibin.co/2gmGEmbRiRHp.png)
 
- 
 
 
 
