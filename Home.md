@@ -48,8 +48,8 @@
 | ------------- |:-------------:
 | Actors      | Logged in User, Administrator
 | Description      | A user of the System uploads media- Image. 
-| Basic flow      |  The System prompts user for Title, Description, Category, language, and group. The user enters in the information and when he click on "KEEP THIS" button image is stored for upload.
-![Add media- Image] ( https://ibin.co/2gmGEmbRiRHp.png)
+| Basic flow      |  The System prompts user for Title, Description, Category, language, and group. The user enters in the information . User can take the picture from a camera by clicking on "TAKE PHOTO" or he can browse and select and existing image for upload . When he click on "KEEP THIS" button image is stored for upload.
+![Add media- Image] ( https://ibin.co/2gmOp7Al2LgR.png)
 
 ### Use case 4: Add media- Video
 | Use case name     | Add Video
@@ -66,7 +66,6 @@
 | Description      | A user of the System uploads media- Audio. 
 | Basic flow      |  The System prompts user for Title, Description, Category, language, and group. The user enters in the information and when he click on "KEEP THIS" button image is stored for upload.
 ![Add media- Audio] ( https://ibin.co/2gmGEmbRiRHp.png)
-
 
 
 
