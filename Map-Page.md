@@ -4,11 +4,11 @@
 | Actors      | User, Administrator 
 | Description      | Email shall be used in login operations along with the strong password
 | Basic flow      | As soon as the app is booted the map screen will be visible. The user can browse the map. The map will show the current location and explore the areas around the current user location.
-
-|Alternate Flows      | If the User is logged in , the ADD Media TABS will be visible and also the Upload option will be available.
+| Alternate Flows        | If the User is logged in , the ADD Media TABS will be visible and also the Upload option will be available.
+|     | 
 |Post condition |
 |Success | The User is able to select the marker and read the information about the heritage location
 |Failure | Unable to get the map if internet is absent or if the current map area is not loaded. We might have to support off line loading of maps.
 
 
-![Login] (https://ibin.co/2gmFcgzAq2hS.png)
+![Map View] (https://ibin.co/2gmwzVwBk3OL.png)
