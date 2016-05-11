@@ -35,20 +35,12 @@
 |Failure |User is unable to log in for one or more reasons and is returned to the home page as a Guest.
 
 ![Register] (https://ibin.co/2gmDBZwkYOLe.png)
-### Use case 3: Add media- Image
-| Use case name     | Add image
+### Use case 3: Add media- Audio
+| Use case name     | Add Audio
 | ------------- |:-------------:
 | Actors      | Logged in User, Administrator
 | Description      | A user of the System uploads media- Image. 
-| Basic flow      |  The System prompts user for Title, Description, Category, language, and group. The user enters in the information and when he click on "KEEP THIS" button image is stored for upload.
-![Add media- Image] ( https://ibin.co/2gmGEmbRiRHp.png)
-
-### Use case 3: Add media- Image
-| Use case name     | Add image
-| ------------- |:-------------:
-| Actors      | Logged in User, Administrator
-| Description      | A user of the System uploads media- Image. 
-| Basic flow      |  The System prompts user for Title, Description, Category, language, and group. The user enters in the information . User can take the picture from a camera by clicking on "TAKE PHOTO" or he can browse and select and existing image for upload . When he click on "KEEP THIS" button image is stored for upload.
+| Basic flow      |  The System prompts user for Title, Description, Category, language, and group. The user enters in the information and then the user has two options to either record audio or upload existing audio. The user has to click on Stop to end recording and he can listen to audio by clicking in Play button. When user clicks on "KEEP THIS" button video is stored for upload.
 ![Add media- Image] ( https://ibin.co/2gmOp7Al2LgR.png)
 
 ### Use case 4: Add media- Video
@@ -59,14 +51,13 @@
 | Basic flow      |  The System prompts user for Title, Description, Category, language, and group. The user enters in the information and then the user has two options to either record video or upload existing video. The user has to click on Stop to end recording and he can have a preview look by clicking in Play button. When user clicks on "KEEP THIS" button video is stored for upload.
 ![Add media- Video] ( https://ibin.co/2gmNL0hjsIWo.png)
 
-### Use case 5: Add media- Audio
-| Use case name     | Add Audio
+### Use case 5: Add media- Image
+| Use case name     | Add Image
 | ------------- |:-------------:
 | Actors      | Logged in User, Administrator
 | Description      | A user of the System uploads media- Audio. 
 | Basic flow      |  The System prompts user for Title, Description, Category, language, and group. The user enters in the information and when he click on "KEEP THIS" button image is stored for upload.
 ![Add media- Audio] ( https://ibin.co/2gmGEmbRiRHp.png)
-
 
 
 
