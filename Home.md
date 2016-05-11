@@ -36,7 +36,7 @@
 | ------------- |:-------------:
 | Actors      | Logged in User, Administrator
 | Description      | A user of the System uploads media- Image. 
-| Basic flow      | The logged in user uploads the image. The System prompts user for Title, Description, Category, language, and group. The user enters in the information and uploads the image.
+| Basic flow      |  The System prompts user for Title, Description, Category, language, and group. The user enters in the information and when he click on "KEEP THIS" button image is stored for upload.
 
  
 
