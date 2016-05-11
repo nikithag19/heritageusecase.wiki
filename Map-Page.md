@@ -13,8 +13,10 @@
 
 
 
-Category Search 
+### Map View
+
+![Map View ] (https://imagebin.ca/2gmwzVwBk3OL/firsscreen.png)
 Category Search 
 
-![Map Category Search ] (https://imagebin.ca/2gmwzVwBk3OL/firsscreen.png)
+### Category Search 
 ![Map Category Search ] (https://ibin.co/2gmxcXcxWPyL.png)
