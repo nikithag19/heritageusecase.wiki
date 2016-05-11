@@ -1,4 +1,3 @@
-![Register] (https://ibin.co/2gmDBZwkYOLe.png)
 ### Use case 3: Add media- Audio
 | Use case name     | Add Audio
 | ------------- |:-------------:
