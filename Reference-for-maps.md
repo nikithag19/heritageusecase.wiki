@@ -14,4 +14,8 @@ Skill pages
 
 ![sp](http://www.android-app-patterns.com/img/screens/537fede739df2_thumb.jpg)
 
+Google offers
+
+![dropdown](http://www.android-app-patterns.com/img/sets/dropdowns/Google%20Local_9_dropdowns_thumb.jpg)
+
 
