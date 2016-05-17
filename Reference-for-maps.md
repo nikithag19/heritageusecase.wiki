@@ -8,7 +8,10 @@ Realtor.ca
 
 Periscope
 
-![prs](http://cdn.pttrns.com/534/6261_f.jpg)
+![prc](http://cdn.pttrns.com/534/6261_w270.jpg)
 
+Skill pages
+
+![sp](http://www.android-app-patterns.com/img/screens/537fede739df2_thumb.jpg)
 
 
